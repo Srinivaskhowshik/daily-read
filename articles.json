@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "source": "aeon",
+    "title": "The wind and the song: the treachery of AI",
+    "url": "https://aeon.co/videos/what-does-it-mean-when-humans-and-technology-become-indistinguishable",
+    "author": "Aeon Video",
+    "publishedAt": "2026-11-23T11:01:00.000Z",
+    "date": "23 Nov 2026",
+    "image": "https://images.aeonmedia.co/images/843e9a5c-2745-49cd-bb43-931674e4832d/the-wind-and-the-song-landscape-2-ai.jpg?width=1200&quality=75&format=auto"
+  },
+  {
+    "source": "bigthink",
+    "title": "What happens when AI splits up your friend group?",
+    "url": "https://bigthink.com/history-society/what-happens-when-ai-splits-up-your-friend-group/",
+    "author": "Elise Leise",
+    "publishedAt": "2026-11-23T14:00:00.000Z",
+    "date": "23 Nov 2026",
+    "image": "https://bigthink.com/wp-content/uploads/2026/11/AI_Splitting_Up_Friend_Group.jpg?quality=85&w=640"
+  },
+  {
+    "source": "psyche",
+    "title": "Learning to leave",
+    "url": "https://psyche.co/turning-points/my-dog-had-separation-anxiety-i-had-ptsd-how-did-we-cope",
+    "author": "Tracy Strauss",
+    "publishedAt": "2026-11-23T11:00:00.000Z",
+    "date": "23 Nov 2026",
+    "image": "https://images.aeonmedia.co/images/d4277004-17c7-4247-bc9b-1013fa6cd46e/main-beauthedog-2.jpg?top=0&left=0&cropWidth=2352&cropHeight=1323&width=1200&quality=75&format=auto"
+  },
+  {
+    "source": "aeon",
+    "title": "A colossal oscillation",
+    "url": "https://aeon.co/essays/what-can-we-learn-from-the-past-experience-of-el-nino",
+    "author": "Dagomar Degroot",
+    "publishedAt": "2026-11-23T11:00:00.000Z",
+    "date": "23 Nov 2026",
+    "image": "https://images.aeonmedia.co/images/db143ee5-8693-43d5-a478-870c77a733a7/trevor-farrer-bom-.jpg?width=1200&quality=75&format=auto"
+  },
+  {
+    "source": "bigthink",
+    "title": "Euclid’s newest release unveils a cosmic treasure trove",
+    "url": "https://bigthink.com/starts-with-a-bang/euclid-release-cosmic-treasure/",
+    "author": "Ethan Siegel",
+    "publishedAt": "2026-11-23T07:00:00.000Z",
+    "date": "23 Nov 2026",
+    "image": "https://bigthink.com/wp-content/uploads/2026/11/10_Euclid_DR1_Images_ZoomInfography-8K4K.jpg?quality=85&w=640"
+  }
+]
