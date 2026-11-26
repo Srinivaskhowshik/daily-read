@@ -1,38 +1,65 @@
 [
   {
     "source": "aeon",
-    "title": "The passing",
-    "url": "https://aeon.co/videos/a-veterinarian-helps-cindy-say-goodbye-to-fiona-her-17-year-old-dog",
+    "title": "Lina Ghotmeh: archaeology of the future",
+    "url": "https://aeon.co/videos/a-lebanese-architects-mission-to-build-structures-that-heal",
     "author": "Aeon Video",
-    "publishedAt": "2026-11-25T11:01:00.000Z",
-    "date": "25 Nov 2026",
-    "image": "https://images.aeonmedia.co/images/385ed371-546c-49fb-ae83-20783d17e0c3/the-passing-landscape-1.jpg?width=1200&quality=75&format=auto"
+    "publishedAt": "2026-11-26T11:01:00.000Z",
+    "date": "26 Nov 2026",
+    "image": "https://images.aeonmedia.co/images/54815ddf-dc20-474d-82d9-757571536dd1/lina-ghotmeh-archaeology-of-the-future-landscape-1.jpg?width=1200&quality=75&format=auto"
   },
   {
     "source": "bigthink",
-    "title": "The “facts” you learned at school that other countries tell differently",
-    "url": "https://bigthink.com/mini-philosophy/the-facts-you-learned-at-school-that-other-countries-tell-differently/",
-    "author": "Jonny Thomson",
-    "publishedAt": "2026-11-25T15:30:00.000Z",
-    "date": "25 Nov 2026",
-    "image": "https://bigthink.com/wp-content/uploads/2026/11/facts-diff-other-countries.png?quality=80&w=640"
+    "title": "How propagandists weaponize archaeology to rewrite the past",
+    "url": "https://bigthink.com/history-society/how-propagandists-weaponize-archaeology/",
+    "author": "Sam Kean",
+    "publishedAt": "2026-11-26T15:30:00.000Z",
+    "date": "26 Nov 2026",
+    "image": "https://bigthink.com/wp-content/uploads/2026/11/weaponized-archaeology.jpg?quality=85&w=640"
   },
   {
     "source": "psyche",
-    "title": "Alone-together in Karachi",
-    "url": "https://psyche.co/turning-points/the-streets-of-karachi-scared-me-less-than-home-did",
-    "author": "Sadia Khatri",
-    "publishedAt": "2026-11-25T11:00:00.000Z",
-    "date": "25 Nov 2026",
-    "image": "https://images.aeonmedia.co/images/2c93b1cd-a5bf-4097-8468-9c953c8367c7/v4-badarcommercial4.jpg?top=138&left=0&cropWidth=2624&cropHeight=1476&width=1200&quality=75&format=auto"
+    "title": "There and back",
+    "url": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
+    "author": "Pam Weintraub",
+    "publishedAt": "2026-11-26T11:00:00.000Z",
+    "date": "26 Nov 2026",
+    "image": "https://images.aeonmedia.co/images/d78fd84c-6589-4089-ac48-f2f7f41cb932/pam-projects-main.jpg?top=283&left=9&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto"
+  },
+  {
+    "source": "aeon",
+    "title": "The pretendian wars",
+    "url": "https://aeon.co/essays/falsely-claiming-indigenous-identity-is-a-grave-form-of-theft",
+    "author": "Dina Gilio-Whitaker",
+    "publishedAt": "2026-11-26T11:00:00.000Z",
+    "date": "26 Nov 2026",
+    "image": "https://images.aeonmedia.co/images/e68a91ac-5959-4ae2-9d6b-7320076b26c7/grey-owl-feather-essay.jpg?width=1200&quality=75&format=auto"
   },
   {
     "source": "bigthink",
-    "title": "Voyager’s cosmic map of Earth’s location: Cute, but wrong",
-    "url": "https://bigthink.com/starts-with-a-bang/voyager-cosmic-map-wrong/",
+    "title": "“One of the most stupid ideas” – a physicist on simulation theory",
+    "url": "https://bigthink.com/series/conversations/rovelli-simulation-theory/",
+    "author": "Carlo Rovelli, Jonny Thomson",
+    "publishedAt": "2026-11-26T14:00:00.000Z",
+    "date": "26 Nov 2026",
+    "image": "https://bigthink.com/wp-content/uploads/2026/11/MPP5_Carlo_Rovelli1-for-website.png?quality=80&w=640"
+  },
+  {
+    "source": "psyche",
+    "title": "What exile was like for the first people called ‘refugees’",
+    "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
+    "author": "Nora Baker",
+    "publishedAt": "2026-11-26T11:00:00.000Z",
+    "date": "26 Nov 2026",
+    "image": "https://images.aeonmedia.co/images/68ada2f7-60e3-4dde-8222-99fab8ecc80a/sz-rp-p-1896-a-19368-1049.jpg?top=130&left=0&cropWidth=2480&cropHeight=1395&width=1200&quality=75&format=auto"
+  },
+  {
+    "source": "bigthink",
+    "title": "These 5 “what ifs” could have changed cosmic history",
+    "url": "https://bigthink.com/starts-with-a-bang/5-what-ifs-change-cosmic-history/",
     "author": "Ethan Siegel",
-    "publishedAt": "2026-11-25T07:00:00.000Z",
-    "date": "25 Nov 2026",
-    "image": "https://bigthink.com/wp-content/uploads/2026/11/The_Sounds_of_Earth_-_GPN-2000-001976.jpg?quality=85&w=640"
+    "publishedAt": "2026-11-26T07:00:00.000Z",
+    "date": "26 Nov 2026",
+    "image": "https://bigthink.com/wp-content/uploads/2022/08/13.8_Multiverse_Lead.jpg?quality=85&w=640"
   }
 ]
