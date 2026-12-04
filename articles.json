@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "source": "aeon",
+    "title": "When I vanished",
+    "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+    "author": "Webb Wright",
+    "publishedAt": "2026-12-04T11:00:00.000Z",
+    "date": "4 Dec 2026",
+    "image": "https://images.aeonmedia.co/images/cd03847d-2315-482e-878e-94207b1e5bf7/essay-nn11525145.jpg?width=1200&quality=75&format=auto"
+  },
+  {
+    "source": "bigthink",
+    "title": "Ask Ethan: Did the Universe begin with inflation or the Big Bang?",
+    "url": "https://bigthink.com/starts-with-a-bang/universe-begin-inflation-big-bang/",
+    "author": "Ethan Siegel",
+    "publishedAt": "2026-12-04T07:00:00.000Z",
+    "date": "4 Dec 2026",
+    "image": "https://bigthink.com/wp-content/uploads/2023/11/The-Universe-Tentpole-What-was-it-like-at-the-beginning-of-the-Big-Bang.jpg?quality=85&w=640"
+  },
+  {
+    "source": "psyche",
+    "title": "How the ‘surreal’ was drained of its radical potential",
+    "url": "https://psyche.co/ideas/how-the-surreal-was-drained-of-its-radical-potential",
+    "author": "Brittany Rosemary Jones",
+    "publishedAt": "2026-12-04T11:00:00.000Z",
+    "date": "4 Dec 2026",
+    "image": "https://images.aeonmedia.co/images/82c6ead4-4121-401b-9826-c42967f268ac/sz-parade-gettyimages-1136637479.jpg?top=131&left=0&cropWidth=2512&cropHeight=1413&width=1200&quality=75&format=auto"
+  }
+]
