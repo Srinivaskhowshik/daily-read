@@ -1,11 +1,38 @@
 [
   {
+    "source": "aeon",
+    "title": "The roots weaver",
+    "url": "https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving",
+    "author": "Aeon Video",
+    "publishedAt": "2026-12-07T11:01:00.000Z",
+    "date": "7 Dec 2026",
+    "image": "https://images.aeonmedia.co/images/2ed816b8-087e-4c3c-ab9d-337b893aca8d/the-roots-weaver-landscape-1.jpg?width=1200&quality=75&format=auto"
+  },
+  {
     "source": "bigthink",
-    "title": "How to be happy twice",
-    "url": "https://bigthink.com/mini-philosophy/how-to-be-happy-twice/",
-    "author": "Jonny Thomson",
-    "publishedAt": "2026-12-06T14:00:00.000Z",
-    "date": "6 Dec 2026",
-    "image": "https://bigthink.com/wp-content/uploads/2026/12/TSE-3_lead.png?quality=80&w=640"
+    "title": "Gaia delivers our first accurate, external view of the Milky Way",
+    "url": "https://bigthink.com/starts-with-a-bang/gaia-accurate-external-view-milky-way/",
+    "author": "Ethan Siegel",
+    "publishedAt": "2026-12-07T07:00:00.000Z",
+    "date": "7 Dec 2026",
+    "image": "https://bigthink.com/wp-content/uploads/2026/12/Cover_MW.jpg?quality=85&w=640"
+  },
+  {
+    "source": "psyche",
+    "title": "The neuroscience of how gaslighting makes you doubt your own mind",
+    "url": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
+    "author": "Willis Klein",
+    "publishedAt": "2026-12-07T11:00:00.000Z",
+    "date": "7 Dec 2026",
+    "image": "https://images.aeonmedia.co/images/5c0e5a98-ef85-4e1b-b66a-93ade11ff056/sz-alamy-hcd82w.jpg?top=109&left=0&cropWidth=2080&cropHeight=1170&width=1200&quality=75&format=auto"
+  },
+  {
+    "source": "aeon",
+    "title": "Permission to belong",
+    "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
+    "author": "Ambihai Akilan",
+    "publishedAt": "2026-12-07T11:00:00.000Z",
+    "date": "7 Dec 2026",
+    "image": "https://images.aeonmedia.co/images/ef6b054d-0058-4b98-81b8-073a1c2a5a2e/essay-panos_00236737.jpg?width=1200&quality=75&format=auto"
   }
 ]
