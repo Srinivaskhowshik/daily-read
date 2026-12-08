@@ -1,38 +1,56 @@
 [
   {
     "source": "aeon",
-    "title": "The roots weaver",
-    "url": "https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving",
-    "author": "Aeon Video",
-    "publishedAt": "2026-12-07T11:01:00.000Z",
-    "date": "7 Dec 2026",
-    "image": "https://images.aeonmedia.co/images/2ed816b8-087e-4c3c-ab9d-337b893aca8d/the-roots-weaver-landscape-1.jpg?width=1200&quality=75&format=auto"
+    "title": "The whole of capitalism",
+    "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+    "author": "Sven Beckert",
+    "publishedAt": "2026-12-08T11:00:00.000Z",
+    "date": "8 Dec 2026",
+    "image": "https://images.aeonmedia.co/images/ef0f8bc9-4b1a-4698-9b67-6bd5a379ed73/essay-al-hariri-traders-v2.jpg?width=1200&quality=75&format=auto"
   },
   {
     "source": "bigthink",
-    "title": "Gaia delivers our first accurate, external view of the Milky Way",
-    "url": "https://bigthink.com/starts-with-a-bang/gaia-accurate-external-view-milky-way/",
-    "author": "Ethan Siegel",
-    "publishedAt": "2026-12-07T07:00:00.000Z",
-    "date": "7 Dec 2026",
-    "image": "https://bigthink.com/wp-content/uploads/2026/12/Cover_MW.jpg?quality=85&w=640"
+    "title": "5 books that offer a window into modern China — without the cliches",
+    "url": "https://bigthink.com/books/5-books-on-china/",
+    "author": "Josh Browning",
+    "publishedAt": "2026-12-08T15:30:00.000Z",
+    "date": "8 Dec 2026",
+    "image": "https://bigthink.com/wp-content/uploads/2026/12/5-books-modern-china.jpg?quality=85&w=640"
   },
   {
     "source": "psyche",
-    "title": "The neuroscience of how gaslighting makes you doubt your own mind",
-    "url": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
-    "author": "Willis Klein",
-    "publishedAt": "2026-12-07T11:00:00.000Z",
-    "date": "7 Dec 2026",
-    "image": "https://images.aeonmedia.co/images/5c0e5a98-ef85-4e1b-b66a-93ade11ff056/sz-alamy-hcd82w.jpg?top=109&left=0&cropWidth=2080&cropHeight=1170&width=1200&quality=75&format=auto"
+    "title": "Your daydreams are stranger than you think",
+    "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
+    "author": "Jennifer M Windt & Manuela Kirberg",
+    "publishedAt": "2026-12-08T11:00:00.000Z",
+    "date": "8 Dec 2026",
+    "image": "https://images.aeonmedia.co/images/7916a720-c30c-4221-a2e9-5b09cc0fb7c0/sz-2012-10-14t120000z_1695068494_gm1e8ae0urd01_rtrmadp_3_space-shuttle.jpg?top=133&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto"
   },
   {
-    "source": "aeon",
-    "title": "Permission to belong",
-    "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
-    "author": "Ambihai Akilan",
-    "publishedAt": "2026-12-07T11:00:00.000Z",
-    "date": "7 Dec 2026",
-    "image": "https://images.aeonmedia.co/images/ef6b054d-0058-4b98-81b8-073a1c2a5a2e/essay-panos_00236737.jpg?width=1200&quality=75&format=auto"
+    "source": "bigthink",
+    "title": "Treating rare diseases is a funding problem, not a science problem ",
+    "url": "https://bigthink.com/sponsored/treating-rare-diseases-is-a-funding-problem-not-a-science-problem/",
+    "author": "Neil Kumar",
+    "publishedAt": "2026-12-08T14:00:00.000Z",
+    "date": "8 Dec 2026",
+    "image": "https://bigthink.com/wp-content/uploads/2026/12/Bio-Bridge-Marquee-2-Web.png?quality=80&w=640"
+  },
+  {
+    "source": "psyche",
+    "title": "Someone else’s war",
+    "url": "https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself",
+    "author": "Sunita Neupane",
+    "publishedAt": "2026-12-08T11:00:00.000Z",
+    "date": "8 Dec 2026",
+    "image": "https://images.aeonmedia.co/images/331a7662-94d1-4866-9e7c-71a0606892a4/bloodied-sneaker.jpg?top=231&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto"
+  },
+  {
+    "source": "bigthink",
+    "title": "A kill shot for the line separating planets and brown dwarfs",
+    "url": "https://bigthink.com/starts-with-a-bang/line-separating-planets-brown-dwarfs/",
+    "author": "Ethan Siegel",
+    "publishedAt": "2026-12-08T07:00:00.000Z",
+    "date": "8 Dec 2026",
+    "image": "https://bigthink.com/wp-content/uploads/2026/12/gaia-planets.jpg?quality=85&w=640"
   }
 ]
