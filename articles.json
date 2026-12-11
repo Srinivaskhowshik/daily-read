@@ -1,65 +1,47 @@
 [
   {
     "source": "aeon",
-    "title": "Ani",
-    "url": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one",
-    "author": "Aeon Video",
-    "publishedAt": "2026-12-10T11:01:00.000Z",
-    "date": "10 Dec 2026",
-    "image": "https://images.aeonmedia.co/images/aae7acb0-afc9-420b-94c8-71b1228e0fc8/ani-landscape-1-v2.jpg?width=1200&quality=75&format=auto"
+    "title": "The vindication of Ernst Mach?",
+    "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+    "author": "Katharine Mullen",
+    "publishedAt": "2026-12-11T11:00:00.000Z",
+    "date": "11 Dec 2026",
+    "image": "https://images.aeonmedia.co/images/00c6631c-525e-4c54-a014-98da6b217e46/essay-nn11553628.jpg?width=1200&quality=75&format=auto"
   },
   {
     "source": "bigthink",
-    "title": "The planet that brought itself to life",
-    "url": "https://bigthink.com/series/the-big-think-interview/improbable-life-evolution/",
-    "author": "Sean Carroll, Sara Walker",
-    "publishedAt": "2026-12-10T20:56:20.000Z",
-    "date": "10 Dec 2026",
-    "image": "https://bigthink.com/wp-content/uploads/2026/12/A1-YT-WIL02.jpg?quality=85&w=640"
+    "title": "What the great age of storytelling teaches us about reading for pleasure",
+    "url": "https://bigthink.com/books/the-great-age-of-storytelling/",
+    "author": "Tim Brinkhof",
+    "publishedAt": "2026-12-11T15:30:00.000Z",
+    "date": "11 Dec 2026",
+    "image": "https://bigthink.com/wp-content/uploads/2026/12/escapist-fiction-hand-drawn.jpg?quality=85&w=640"
   },
   {
     "source": "psyche",
-    "title": "How to find your way through a cancer diagnosis",
-    "url": "https://psyche.co/guides/how-to-find-your-way-through-a-cancer-diagnosis",
-    "author": "Jane Clark",
-    "publishedAt": "2026-12-10T11:00:00.000Z",
-    "date": "10 Dec 2026",
-    "image": "https://images.aeonmedia.co/images/7fc9adc0-c71c-4a7e-9bc9-6c4970adf753/sz-compagnons-rnmrwtby_nu-unsplash.jpg?top=100&left=0&cropWidth=1920&cropHeight=1080&width=1200&quality=75&format=auto"
-  },
-  {
-    "source": "aeon",
-    "title": "Our vital systems",
-    "url": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
-    "author": "Nathalie Pettorelli",
-    "publishedAt": "2026-12-10T11:00:00.000Z",
-    "date": "10 Dec 2026",
-    "image": "https://images.aeonmedia.co/images/be13b049-9b42-4189-8f6c-32194a98245d/essay-panos_00292351.jpg?width=1200&quality=75&format=auto"
+    "title": "Matrescence",
+    "url": "https://psyche.co/videos/matrescence-in-a-word-the-profound-ways-motherhood-reshapes-the-self",
+    "author": "Psyche Video",
+    "publishedAt": "2026-12-11T11:01:00.000Z",
+    "date": "11 Dec 2026",
+    "image": "https://images.aeonmedia.co/images/fc4f4ac9-9585-442c-9464-833ebcd2d369/matrescence-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto"
   },
   {
     "source": "bigthink",
-    "title": "99% of your mind is busy – let the sublime break it open",
-    "url": "https://bigthink.com/series/conversations/robert-greene-sublime/",
-    "author": "Robert Greene, Jonny Thomson",
-    "publishedAt": "2026-12-10T14:00:00.000Z",
-    "date": "10 Dec 2026",
-    "image": "https://bigthink.com/wp-content/uploads/2026/12/MPP7_Robert_Greene1-v02-For-Website.png?quality=80&w=640"
-  },
-  {
-    "source": "bigthink",
-    "title": "How to build a team of impact players",
-    "url": "https://bigthink.com/plus/how-to-build-a-team-of-impact-players/",
-    "author": "Josh Browning",
-    "publishedAt": "2026-12-10T10:59:42.000Z",
-    "date": "10 Dec 2026",
-    "image": "https://bigthink.com/wp-content/uploads/2026/12/liz-wiseman2.png?quality=80&w=640"
-  },
-  {
-    "source": "bigthink",
-    "title": "The big problem of dark energy’s tiny, non-zero value",
-    "url": "https://bigthink.com/starts-with-a-bang/big-problem-dark-energy/",
+    "title": "Ask Ethan: Why did you join the US’s scientific brain drain?",
+    "url": "https://bigthink.com/starts-with-a-bang/why-join-us-brain-drain/",
     "author": "Ethan Siegel",
-    "publishedAt": "2026-12-10T07:00:00.000Z",
-    "date": "10 Dec 2026",
-    "image": "https://bigthink.com/wp-content/uploads/2023/03/AllUlimits.jpg?quality=85&w=640"
+    "publishedAt": "2026-12-11T07:00:00.000Z",
+    "date": "11 Dec 2026",
+    "image": "https://bigthink.com/wp-content/uploads/2025/08/HWO_EAC_Mirrors_Update_V001.00300_print.jpg?quality=85&w=640"
+  },
+  {
+    "source": "psyche",
+    "title": "The ride of his life",
+    "url": "https://psyche.co/portraits/big-wave-surfer-andrew-cotton-on-chasing-the-perfect-ride",
+    "author": "M M Owen",
+    "publishedAt": "2026-12-11T11:00:00.000Z",
+    "date": "11 Dec 2026",
+    "image": "https://images.aeonmedia.co/images/c74235f9-f64f-446b-8b3d-30bb730712ed/main-cotty_psych-1-2.jpg?top=128&left=0&cropWidth=2448&cropHeight=1377&width=1200&quality=75&format=auto"
   }
 ]
