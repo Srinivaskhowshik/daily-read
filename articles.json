@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "source": "aeon",
+    "title": "Plato’s ship of state",
+    "url": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
+    "author": "Aeon Video",
+    "publishedAt": "2026-12-16T11:01:00.000Z",
+    "date": "16 Dec 2026",
+    "image": "https://images.aeonmedia.co/images/616e35fa-bb7d-4a22-8e27-e7254899a16d/platos-ship-of-state-landscape-1.jpg?width=1200&quality=75&format=auto"
+  },
+  {
+    "source": "bigthink",
+    "title": "The unaffordable true cost of 1 million AI data centers in space",
+    "url": "https://bigthink.com/starts-with-a-bang/true-cost-million-ai-data-centers-space/",
+    "author": "Ethan Siegel",
+    "publishedAt": "2026-12-16T07:00:00.000Z",
+    "date": "16 Dec 2026",
+    "image": "https://bigthink.com/wp-content/uploads/2026/12/261125-starmind2-1260x709-1.jpg?quality=85&w=640"
+  },
+  {
+    "source": "psyche",
+    "title": "Why catharsis isn’t the answer to anger",
+    "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+    "author": "Amy Arthur",
+    "publishedAt": "2026-12-16T11:00:00.000Z",
+    "date": "16 Dec 2026",
+    "image": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto"
+  },
+  {
+    "source": "psyche",
+    "title": "How to become dirtbag rich",
+    "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
+    "author": "Blake Boles",
+    "publishedAt": "2026-12-16T11:00:00.000Z",
+    "date": "16 Dec 2026",
+    "image": "https://images.aeonmedia.co/images/a5ff7bd7-9007-4ff1-b494-18fc8a05c32a/img_5864-2.jpg?top=425&left=0&cropWidth=3328&cropHeight=1872&width=1200&quality=75&format=auto"
+  }
+]
