@@ -1,65 +1,38 @@
 [
   {
     "source": "aeon",
-    "title": "Lost and found",
-    "url": "https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp",
-    "author": "Aeon Video",
-    "publishedAt": "2026-12-21T11:01:00.000Z",
-    "date": "21 Dec 2026",
-    "image": "https://images.aeonmedia.co/images/adb640c9-6e3c-4239-b7fb-70c3780555da/lost-and-found-landscape-1.jpg?width=1200&quality=75&format=auto"
+    "title": "Mapping our dynamic minds",
+    "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+    "author": "Morten L Kringelbach & Gustavo Deco",
+    "publishedAt": "2026-12-22T11:00:00.000Z",
+    "date": "22 Dec 2026",
+    "image": "https://images.aeonmedia.co/images/ef1898ec-b0f7-4f4a-9ed4-6f8ef5d80b92/gettyimages-3431874.jpg?width=1200&quality=75&format=auto"
   },
   {
     "source": "bigthink",
-    "title": "America has spent generations teaching children to know the answers. New research asks if it’s time to teach them how to not know.",
-    "url": "https://bigthink.com/the-well/america-has-spent-generations-teaching-children-to-know-the-answers-new-research-asks-if-its-time-to-teach-them-how-to-not-know/",
-    "author": "Lee Helland, Tenelle Porter",
-    "publishedAt": "2026-12-21T14:00:00.000Z",
-    "date": "21 Dec 2026",
-    "image": "https://bigthink.com/wp-content/uploads/2026/12/intellectual-humility.jpg?quality=85&w=640"
-  },
-  {
-    "source": "psyche",
-    "title": "Still attached",
-    "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
-    "author": "Deborah Sarvis",
-    "publishedAt": "2026-12-21T11:00:00.000Z",
-    "date": "21 Dec 2026",
-    "image": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&left=0&cropWidth=2720&cropHeight=1530&width=1200&quality=75&format=auto"
-  },
-  {
-    "source": "aeon",
-    "title": "The hominin in the mirror",
-    "url": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
-    "author": "Peter Sahlins",
-    "publishedAt": "2026-12-21T11:00:00.000Z",
-    "date": "21 Dec 2026",
-    "image": "https://images.aeonmedia.co/images/feb1a67f-d9e0-4577-b031-ba920abf738e/essay-gettyimages-1294965815.jpg?width=1200&quality=75&format=auto"
-  },
-  {
-    "source": "bigthink",
-    "title": "Perfectionism has been increasing since 1989",
-    "url": "https://bigthink.com/series/conversations/thomas-curran-perfectionism/",
-    "author": "Thomas Curran, Marvin Liyanage",
-    "publishedAt": "2026-12-21T14:00:00.000Z",
-    "date": "21 Dec 2026",
-    "image": "https://bigthink.com/wp-content/uploads/2026/12/CL4-Thomas-Curran-1-for-website.png?quality=80&w=640"
-  },
-  {
-    "source": "psyche",
-    "title": "Afterimages",
-    "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
-    "author": "Bongani Kona",
-    "publishedAt": "2026-12-21T11:00:00.000Z",
-    "date": "21 Dec 2026",
-    "image": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&left=0&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto"
-  },
-  {
-    "source": "bigthink",
-    "title": "100 new gravitational wave events to celebrate 2026’s end",
-    "url": "https://bigthink.com/starts-with-a-bang/100-new-gravitational-wave-2026/",
+    "title": "Will the most pristine galaxy finally lead us to the first stars?",
+    "url": "https://bigthink.com/starts-with-a-bang/most-pristine-galaxy-first-stars/",
     "author": "Ethan Siegel",
-    "publishedAt": "2026-12-21T07:00:00.000Z",
-    "date": "21 Dec 2026",
-    "image": "https://bigthink.com/wp-content/uploads/2026/12/Eaglecover.png?quality=80&w=640"
+    "publishedAt": "2026-12-22T07:00:00.000Z",
+    "date": "22 Dec 2026",
+    "image": "https://bigthink.com/wp-content/uploads/2026/12/GN-z11.png?quality=80&w=640"
+  },
+  {
+    "source": "psyche",
+    "title": "Grinding is making you worse",
+    "url": "https://psyche.co/videos/to-achieve-a-major-goal-ditch-the-grindset-and-learn-how-to-play",
+    "author": "Psyche Video",
+    "publishedAt": "2026-12-22T11:01:00.000Z",
+    "date": "22 Dec 2026",
+    "image": "https://images.aeonmedia.co/images/fd338c13-c3a4-48b3-aeba-ac0e59cb8167/grinding-is-making-you-worse-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto"
+  },
+  {
+    "source": "psyche",
+    "title": "There is a transformative power in learning how to pause",
+    "url": "https://psyche.co/ideas/there-is-a-transformative-power-in-learning-how-to-pause",
+    "author": "Maya Peretzman",
+    "publishedAt": "2026-12-22T11:00:00.000Z",
+    "date": "22 Dec 2026",
+    "image": "https://images.aeonmedia.co/images/37324c3f-23cf-4e3b-aa93-fde5b0610c41/sz-caitlin-venerussi-wlysmppqtws-unsplash.jpg?top=128&left=0&cropWidth=2448&cropHeight=1377&width=1200&quality=75&format=auto"
   }
 ]
