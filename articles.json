@@ -1,38 +1,38 @@
 [
   {
     "source": "aeon",
-    "title": "Penny, here",
-    "url": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
+    "title": "Gatorville",
+    "url": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up",
     "author": "Aeon Video",
-    "publishedAt": "2026-12-23T11:01:00.000Z",
-    "date": "23 Dec 2026",
-    "image": "https://images.aeonmedia.co/images/379a23d7-0e71-4f26-8863-d3bb6ed9c6f3/penny-here-landscape-1-v2.jpg?width=1200&quality=75&format=auto"
+    "publishedAt": "2026-12-24T11:01:00.000Z",
+    "date": "24 Dec 2026",
+    "image": "https://images.aeonmedia.co/images/fd976f5f-0e69-44b5-9a1f-59d22e08d81a/gatorville-landscape.jpg?width=1200&quality=75&format=auto"
   },
   {
     "source": "bigthink",
-    "title": "The strongest evidence against dark matter just evaporated",
-    "url": "https://bigthink.com/starts-with-a-bang/evidence-against-dark-matter-evaporated/",
+    "title": "Quantum computers: useless until quantum advantage arrives",
+    "url": "https://bigthink.com/starts-with-a-bang/quantum-supremacy-explained/",
     "author": "Ethan Siegel",
-    "publishedAt": "2026-12-23T07:00:00.000Z",
-    "date": "23 Dec 2026",
-    "image": "https://bigthink.com/wp-content/uploads/2023/06/loneliest.jpg?quality=85&w=640"
+    "publishedAt": "2026-12-24T07:00:00.000Z",
+    "date": "24 Dec 2026",
+    "image": "https://bigthink.com/wp-content/uploads/2023/08/BitVSQubit-828.png?quality=80&w=640"
   },
   {
     "source": "psyche",
-    "title": "Understanding seasonal affective disorder",
-    "url": "https://psyche.co/videos/the-elusive-causes-of-seasonal-depression-and-how-to-treat-it",
-    "author": "Psyche Video",
-    "publishedAt": "2026-12-23T11:01:00.000Z",
-    "date": "23 Dec 2026",
-    "image": "https://images.aeonmedia.co/images/ee3470f4-62b4-40fc-9d9a-ca07cd9afa44/understanding-seasonal-affective-disorder-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto"
+    "title": "What does it take to see the world with a skater’s eye?",
+    "url": "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye",
+    "author": "Andrei A Buckareff & Brian Glenney",
+    "publishedAt": "2026-12-24T11:00:00.000Z",
+    "date": "24 Dec 2026",
+    "image": "https://images.aeonmedia.co/images/61f6e828-0d1a-489c-9bf8-fb3db2480ae0/sz-final-gettyimages-1264216288.jpg?top=209&left=0&cropWidth=2736&cropHeight=1539&width=1200&quality=75&format=auto"
   },
   {
-    "source": "psyche",
-    "title": "The last heresy",
-    "url": "https://psyche.co/turning-points/my-fiance-doesnt-like-dogs-the-red-flag-was-my-reaction",
-    "author": "Olivia Richter",
-    "publishedAt": "2026-12-23T11:00:00.000Z",
-    "date": "23 Dec 2026",
-    "image": "https://images.aeonmedia.co/images/21821e53-da56-4870-afdf-eec9be899e53/main-winni-scale.jpg?top=129&left=0&cropWidth=2480&cropHeight=1395&width=1200&quality=75&format=auto"
+    "source": "aeon",
+    "title": "What is a non-foolish risk?",
+    "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+    "author": "Duncan Pritchard",
+    "publishedAt": "2026-12-24T11:00:00.000Z",
+    "date": "24 Dec 2026",
+    "image": "https://images.aeonmedia.co/images/911607cc-e88d-4daf-b39e-5da431d46957/essay-dynamite.jpg?width=1200&quality=75&format=auto"
   }
 ]
