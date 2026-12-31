@@ -1,11 +1,20 @@
 [
   {
     "source": "bigthink",
-    "title": "Yes, scientific experts really do know what non-experts don’t",
-    "url": "https://bigthink.com/starts-with-a-bang/scientific-experts-non-experts/",
+    "title": "How Wikipedia became a source of truth",
+    "url": "https://bigthink.com/series/conversations/jimmy-wales-on-truth/",
+    "author": "Jimmy Wales, Jonny Thomson",
+    "publishedAt": "2026-12-31T14:00:00.000Z",
+    "date": "31 Dec 2026",
+    "image": "https://bigthink.com/wp-content/uploads/2026/11/MPP6_Jimmy_Wales1-for_website.png?quality=80&w=640"
+  },
+  {
+    "source": "bigthink",
+    "title": "Humanity must learn to be smarter than yeast cells to survive",
+    "url": "https://bigthink.com/starts-with-a-bang/humanity-yeast-cells/",
     "author": "Ethan Siegel",
-    "publishedAt": "2026-12-30T07:00:00.000Z",
-    "date": "30 Dec 2026",
-    "image": "https://bigthink.com/wp-content/uploads/2023/05/8050387298_6b51e73599_k.jpg?quality=85&w=640"
+    "publishedAt": "2026-12-31T08:00:00.000Z",
+    "date": "31 Dec 2026",
+    "image": "https://bigthink.com/wp-content/uploads/2023/03/DSC00091upr-1920x650-1.jpg?quality=85&w=640"
   }
 ]
